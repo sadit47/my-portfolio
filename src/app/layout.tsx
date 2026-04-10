@@ -8,7 +8,7 @@ import BackToTop from "@/components/ui/BackToTop";
 import PageTransition from "@/components/ui/PageTransition";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-project-name.vercel.app"),
+  metadataBase: new URL("https://sadit-portfolio.vercel.app"),
   title: "Sadit Portfolio",
   description: "Full-stack Developer Portfolio - Laravel, React, MySQL",
   icons: {
